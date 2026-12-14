@@ -1,0 +1,17 @@
+def amount_to_pay(a):
+    amount_coins = 0
+    while a > 0:
+        if a - 5 >= 0:
+            a -= 5
+            amount_coins += 1
+        elif a - 2 >= 0:
+            a -= 2
+            amount_coins += 1
+        elif a - 1 >= 0:
+            a -= 1
+            amount_coins += 1
+
+    return amount_coins
+
+
+print(amount_to_pay(100))

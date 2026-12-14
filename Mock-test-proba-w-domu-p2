@@ -1,0 +1,10 @@
+def all_diff(n1,n2,n3):
+    if n1 != n2 :
+        if n1 != n3:
+            if n2 != n3:
+                return True
+
+    return False
+
+
+print(all_diff(4,8,8))

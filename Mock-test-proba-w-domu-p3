@@ -1,0 +1,15 @@
+def acronym(word):
+    new_word = ""
+    new_word += word[0:1]
+    for chum in range(1,len(word)):
+        if word[chum -1:chum] == " ":
+            new_word += word[chum:chum+1]
+
+    return new_word
+
+
+
+
+
+print(acronym("tutel w statku kosmicznym"))
+        

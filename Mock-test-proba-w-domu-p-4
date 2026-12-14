@@ -1,0 +1,13 @@
+def mask_card(card_number):
+    card_n = str(card_number)
+    
+    new_number = card_n[0:2]
+    for i in range(2, len(card_n)-4):
+        new_number += "*"
+
+    
+    new_number += card_n[len(card_n)-4:len(card_n)]
+    return new_number
+
+
+print(mask_card(5290312400019022))
